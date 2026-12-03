@@ -1,0 +1,11 @@
+ATIVIDADE 03 · 2º ANO — HTML, CSS, PHP E BANCO DE DADOS (EducaCão)
+Prazo de entrega: de 30/11 a 04/12.
+
+TODO O PASSO A PASSO ESTÁ NOS PDFs da pasta explicacao/. Siga na ordem:
+  1_HTML_e_CSS.pdf              -> index.html e css/style.css
+  2_PHP_e_Banco_de_Dados.pdf    -> PHP, banco.sql, config.php, conexao.php e salvar.php
+
+PHP e SQL: complete cada ___ . A linha DICA logo acima diz onde achar a resposta.
+O config.php (com a senha) NÃO vai para o GitHub.
+
+Entrega e como me avisar pelo GitHub: veja o README.md.
