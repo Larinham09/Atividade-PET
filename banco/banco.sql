@@ -14,6 +14,7 @@ CREATE TABLE contatos (
     servico        VARCHAR(20) NOT NULL
                CHECK (servico IN ('basico', 'comportamento', 'filhotes')),   -- DICA: os 3 value do <select>   -- DICA: os 3 value do <select>,   -- DICA: os 3 value do <select>
     mensagem        TEXT NOT NULL,                  -- TEXT = texto longo, sem limite
+    criado_em  TIMESTAMP NOT NULL DEFAULT NOW()   -- NOW() = data e hora de agora
 );
 
 -- PARTE 3 · Testar à mão
